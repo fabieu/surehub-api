@@ -1,5 +1,13 @@
 # Changelog
 
+## [7.1.2](https://github.com/fabieu/surehub-api/compare/7.1.1...7.1.2) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** bump actions/create-github-app-token from 3.3.0 to 3.4.0 in the gh-actions-dependencies group ([#185](https://github.com/fabieu/surehub-api/issues/185)) ([8e9c0cf](https://github.com/fabieu/surehub-api/commit/8e9c0cf42093a595daa349a87972624ecfad1fb8))
+* **deps:** bump fastapi from 0.162.2 to 0.162.5 in the minor-updates group ([#183](https://github.com/fabieu/surehub-api/issues/183)) ([ad79e8d](https://github.com/fabieu/surehub-api/commit/ad79e8de7655bf4656b98c56f5c960863f6e7645))
+
 ## [7.1.1](https://github.com/fabieu/surehub-api/compare/7.1.0...7.1.1) (2026-11-12)
 
 
