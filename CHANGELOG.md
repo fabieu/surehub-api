@@ -1,5 +1,15 @@
 # Changelog
 
+## [7.1.2](https://github.com/fabieu/surehub-api/compare/7.1.1...7.1.2) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps-dev:** bump vermin from 1.9.2 to 1.9.3 in the minor-updates group ([#187](https://github.com/fabieu/surehub-api/issues/187)) ([d07262a](https://github.com/fabieu/surehub-api/commit/d07262ad3b10450e91df014a286ae3f05a3dfa3b))
+* **deps:** bump actions/create-github-app-token from 3.3.0 to 3.4.0 in the gh-actions-dependencies group ([#185](https://github.com/fabieu/surehub-api/issues/185)) ([8e9c0cf](https://github.com/fabieu/surehub-api/commit/8e9c0cf42093a595daa349a87972624ecfad1fb8))
+* **deps:** bump fastapi from 0.162.2 to 0.162.5 in the minor-updates group ([#183](https://github.com/fabieu/surehub-api/issues/183)) ([ad79e8d](https://github.com/fabieu/surehub-api/commit/ad79e8de7655bf4656b98c56f5c960863f6e7645))
+* **deps:** bump the gh-actions-dependencies group with 3 updates ([#189](https://github.com/fabieu/surehub-api/issues/189)) ([30a1334](https://github.com/fabieu/surehub-api/commit/30a1334081465cd9bc13ff9356ffe89f1111963f))
+
 ## [7.1.1](https://github.com/fabieu/surehub-api/compare/7.1.0...7.1.1) (2026-11-12)
 
 
